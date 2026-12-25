@@ -1,0 +1,309 @@
+
+/* =====================================================
+   WEEK 3 INTERNSHIP - JAVASCRIPT PORTFOLIO
+   External CSS Stylesheet
+   Includes responsive design and interactive features
+   ===================================================== */
+
+/* 1. GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* 2. GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #100d1c;
+    color: #f5f0ff;
+    line-height: 1.7;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* 3. HEADER */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #241344, #56358c);
+}
+
+header h1 {
+    font-size: 42px;
+    color: #e3c7ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #eee5ff;
+    margin: 5px;
+}
+
+
+/* 4. NAVIGATION */
+nav {
+    text-align: center;
+    padding: 18px;
+    background-color: #1c1630;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #d9b8ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+
+/* 5. GENERAL SECTIONS */
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #1c1730;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+h2 {
+    color: #d9b8ff;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+
+/* 6. ABOUT SECTION */
+#about {
+    text-align: center;
+}
+
+#about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #b98aff;
+    margin: 20px 0;
+}
+
+
+/* 7. SKILLS */
+#skills ul {
+    padding-left: 25px;
+}
+
+#skills li {
+    margin: 10px 0;
+}
+
+
+/* 8. PROJECTS - FLEXBOX */
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#projects h2 {
+    width: 100%;
+}
+
+#projects article {
+    flex: 1 1 250px;
+    padding: 25px;
+    background-color: #30234a;
+    border-radius: 12px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#projects article:hover {
+    transform: translateY(-8px);
+    background-color: #453064;
+}
+
+#projects h3 {
+    color: #d9b8ff;
+    margin-bottom: 12px;
+}
+
+
+/* 9. CONTACT FORM */
+#contact a {
+    color: #c9a1ff;
+}
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #70558f;
+    border-radius: 8px;
+    background-color: #100d1c;
+    color: white;
+    font-family: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #b98aff;
+}
+
+/* Email validation message */
+#emailError {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ff8585;
+}
+
+
+/* 10. GENERAL BUTTONS */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #9865d9;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #b98aff;
+    transform: scale(1.05);
+}
+
+
+/* 11. DARK / LIGHT MODE BUTTON */
+#themeButton {
+    margin-top: 18px;
+    background-color: #b98aff;
+    color: #180d2a;
+    font-weight: 600;
+}
+
+
+/* 12. BACK TO TOP BUTTON */
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 100;
+    background-color: #9865d9;
+    border-radius: 30px;
+    padding: 12px 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+
+/* 13. LIGHT MODE */
+body:not(.dark-mode) {
+    background-color: #f5f0ff;
+    color: #29213a;
+}
+
+body:not(.dark-mode) section {
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(70,40,100,0.12);
+}
+
+body:not(.dark-mode) nav,
+body:not(.dark-mode) footer {
+    background-color: #e7d9f8;
+    color: #29213a;
+}
+
+body:not(.dark-mode) nav a {
+    color: #56358c;
+}
+
+body:not(.dark-mode) #projects article {
+    background-color: #eee4fc;
+}
+
+body:not(.dark-mode) #projects article:hover {
+    background-color: #dfcdf5;
+}
+
+body:not(.dark-mode) #projects h3,
+body:not(.dark-mode) h2 {
+    color: #56358c;
+}
+
+body:not(.dark-mode) input,
+body:not(.dark-mode) textarea {
+    background-color: #ffffff;
+    color: #29213a;
+    border-color: #b98aff;
+}
+
+
+/* 14. FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1c1630;
+    color: #cbbce0;
+}
+
+
+/* 15. MOBILE RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    #projects {
+        flex-direction: column;
+    }
+
+    #projects article {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    #backToTop {
+        bottom: 15px;
+        right: 12px;
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+}
+
+/* END OF WEEK 3 STYLESHEET */
